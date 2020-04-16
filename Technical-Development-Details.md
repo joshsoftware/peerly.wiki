@@ -5,7 +5,7 @@ ReactJS will be used on the front-end and GraphQL will be used to manage data.
 
 These are the various modules: 
 
-* ![Entity Relationship Diagram](http://https://github.com/joshsoftware/peerly/wiki/peerly_db_schema.png)
+* ![Entity Relationship Diagram](https://github.com/joshsoftware/peerly/wiki/peerly_db_schema.png)
 * Authentication Mechanism (link to be added)
 * GraphQL APIs (link to be added)
 * Automation testing
