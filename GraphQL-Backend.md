@@ -1,0 +1,2 @@
+Each each entity, GraphQL backend is expected to expose all attributes and realtionships.
+In case for any entity, a custom method is required, it shall be explicity mentioned in corresponding github issue.
