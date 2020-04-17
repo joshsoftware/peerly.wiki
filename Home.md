@@ -3,7 +3,7 @@ Welcome to the development section for PeerLy. Here are shall document as much o
 The server-side will be built in NodeJS *and* Go in parallel with 2 different teams!
 ReactJS will be used on the front-end and GraphQL will be used to manage data.
 
-Here is the [Entity Relationship Diagram](https://github.com/joshsoftware/peerly/wiki/peerly_db_schema.png)
+Here is the [Entity Relationship Diagram](https://user-images.githubusercontent.com/55141045/79569333-0a743a00-80d5-11ea-9f3a-077d2cda6e30.png)
 
 Different modules to be built:
 
