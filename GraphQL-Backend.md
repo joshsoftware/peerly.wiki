@@ -14,16 +14,22 @@ In case for any entity, a custom method is required, it shall be explicity menti
 - data type defined
 - marked as required or optional
 
+
+***
 GraphQL Backend implementation requires 2 essential things:
+
 1. Schema Definition Language (or SDL)
-2. Resolvers
-  2.1. Query (Read only queries)
+2. Resolvers  
+  2.1. Query (Read only queries)  
   2.2. Mutation (handles create, update, delete)
+
+***
 
 Example: For "users"
 
 Step 1) Schema would be:
 
+```
 type User {
   org_id: ID,
   org: Organization,
@@ -31,21 +37,25 @@ type User {
   email: String,
   display_name: String,
   profile_image_url: String,
-  status: UserStatus
-  role_id: ID
-  role: Role
-  timezone: String
-  hi_5_quota_balance: Int
-  created_on: String
-  updated_on: String
-  updated_by: User
+  status: UserStatus,
+  role_id: ID,
+  role: Role,
+  timezone: String,
+  hi_5_quota_balance: Int,
+  created_on: String,
+  updated_on: String,
+  updated_by: User,  `
 }
-
+```
+  
+```
 enum UserStatus {
-  Activated
+  Activated,
   Deactivated
 }
-
+```
+  
+```  
 type Organization {
   id: ID,
   name: String,
@@ -56,28 +66,36 @@ type Organization {
   hi_5_limit: Int,
   hi_5_quota_renewal_frequency: QuotaRenewalFrequency
 }
-
+```
+  
+```
 enum QuotaRenewalFrequency {
   ...
-}
-
+}  `
+```
+  
+```
 enum SubscriptionStatus {
   ...
 }
-
+```
+  
+```
 type Query {
   users: [User],
   organizations: [Organization]
 }
-
-
+```
+  
+```
 type Mutation {
   insert_user(org_id: ID!, name: String!, email: String!, ...): User
 }
-
-
-Step 2) Define resolver
-
+```
+  
+Step 2) Define resolver  
+  
+```
 const resolvers = {
   Query: {
     users(parent, args, context, info) {
@@ -85,3 +103,4 @@ const resolvers = {
     }
   }
 }
+```
