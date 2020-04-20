@@ -25,7 +25,55 @@ GraphQL Backend implementation requires 2 essential things:
 
 ***
 
-Example: For "users"
+Example 1)
+```
+const { ApolloServer, gql } = require('apollo-server');
+
+// Hardcoded data store
+const books = [
+  {
+    title: 'Harry Potter and the Chamber of Secrets',
+    author: 'J.K. Rowling',
+  },
+  {
+    title: 'Jurassic Park',
+    author: 'Michael Crichton',
+  },
+];
+
+// Schema definition
+const typeDefs = gql`
+  type Book {
+    title: String
+    author: String
+  }
+
+  type Query {
+    books: [Book]
+  }
+`;
+
+// Resolver map
+const resolvers = {
+  Query: {
+    books() {
+      return books;
+    }
+  },
+};
+
+// Pass schema definition and resolvers to the
+// ApolloServer constructor
+const server = new ApolloServer({ typeDefs, resolvers });
+
+// Launch the server
+server.listen().then(({ url }) => {
+  console.log(`🚀  Server ready at ${url}`);
+});
+```
+
+
+Example 2) For "users"
 
 Step 1) Schema would be:
 
