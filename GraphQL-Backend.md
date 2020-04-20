@@ -14,16 +14,74 @@ In case for any entity, a custom method is required, it shall be explicity menti
 - data type defined
 - marked as required or optional
 
-Example: For "users" following attributes will be exposed:
-- org (Organization entity attributes)
-- name
-- email
-- display_name
-- profile_image_url
-- status
-- role (Role object attributes)
-- timezone
-- hi_5_quota_balance
-- created_on
-- updated_on
-- updated_by (User object)
+GraphQL Backend implementation requires 2 essential things:
+1. Schema Definition Language (or SDL)
+2. Resolvers
+  2.1. Query (Read only queries)
+  2.2. Mutation (handles create, update, delete)
+
+Example: For "users"
+
+Step 1) Schema would be:
+
+type User {
+  org_id: ID,
+  org: Organization,
+  name: String,
+  email: String,
+  display_name: String,
+  profile_image_url: String,
+  status: UserStatus
+  role_id: ID
+  role: Role
+  timezone: String
+  hi_5_quota_balance: Int
+  created_on: String
+  updated_on: String
+  updated_by: User
+}
+
+enum UserStatus {
+  Activated
+  Deactivated
+}
+
+type Organization {
+  id: ID,
+  name: String,
+  contact_email: String,
+  domain_name: String,
+  subscription_status: SubscriptionStatus,
+  subscription_valid_upto: String,
+  hi_5_limit: Int,
+  hi_5_quota_renewal_frequency: QuotaRenewalFrequency
+}
+
+enum QuotaRenewalFrequency {
+  ...
+}
+
+enum SubscriptionStatus {
+  ...
+}
+
+type Query {
+  users: [User],
+  organizations: [Organization]
+}
+
+
+type Mutation {
+  insert_user(org_id: ID!, name: String!, email: String!, ...): User
+}
+
+
+Step 2) Define resolver
+
+const resolvers = {
+  Query: {
+    users(parent, args, context, info) {
+      return users;
+    }
+  }
+}
