@@ -89,6 +89,7 @@ type Query {
   
 ```
 type Mutation {
+  // "!" at the end of data type means, mandatory
   insert_user(org_id: ID!, name: String!, email: String!, ...): User
 }
 ```
