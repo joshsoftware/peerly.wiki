@@ -1,3 +1,5 @@
+**GraphQL endpoint**: "/v1/graphql"
+
 Each each entity, GraphQL backend is expected to expose all attributes and relationships.
 
 For each foreign key, expose a method with same name (without "_id"), which exposes the associated object.
