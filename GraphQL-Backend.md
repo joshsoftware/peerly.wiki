@@ -99,7 +99,7 @@ Step 2) Define resolver
 const resolvers = {
   Query: {
     users(parent, args, context, info) {
-      return users;
+      return users; # list of users queried from db or another endpoint.
     }
   }
 }
