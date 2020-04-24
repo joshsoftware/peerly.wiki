@@ -8,15 +8,16 @@
 }
 ```
 
-Examples:
+## API Endpoints
 
-1. `POST /v1/oauth/google`
+1. ### Google login
+`POST /v1/oauth/google`
 
-## Payload:
-
+### Payload:
+```
 access_token: ""
-
-## Success Response:
+```
+### Success Response:
 
 Status code: 200 (ok)
 
@@ -28,7 +29,7 @@ Status code: 200 (ok)
 }
 ```
 
-## Error Response:
+### Error Response:
 
 Status Code: 401 (Unauthorized)
 
