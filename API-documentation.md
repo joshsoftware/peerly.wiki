@@ -15,7 +15,7 @@
 
 ### Payload:
 ```
-access_token: ""
+access_token: "" (required)
 ```
 ### Success Response:
 
