@@ -34,15 +34,19 @@ Status code: 200 (ok)
 Status Code: 401 (Unauthorized)
 
 ```
-{
-  message: "unauthorized user"
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
 }
 ```
 
 Status Code: 500 (InternalServerError)
 
 ```
-{
-  message: "internal server error"
+{ 
+  "error": {
+     message: "internal server error"
+  }
 }
 ```
