@@ -27,6 +27,20 @@ Status code: 200 (ok)
     token: <string>
   }
 }
+
+### Claims inside JWT token:
+
+iss: "node.peerly.com"
+sub: <user-id> or <uuid> to uniquely identify a user
+aud: <base url of react ui> (for now it can be "peerly.com")
+exp: epoch (seconds) - on or after which it will not be accepted
+nbf: epoch (seconds) - token older than this time won't be accepted
+iat: epoch (seconds) - time of issuing the token
+"https://peerly.com": {
+   "roleId": <role-id>,
+   "orgId": <org-id>,
+   "orgName": "<name of org>"
+ }
 ```
 
 ### Error Response:
