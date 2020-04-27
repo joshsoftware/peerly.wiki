@@ -112,7 +112,8 @@ Status code: 201 (created)
 ```
 {
   data: {
-    "description": <description>
+    "id": <id>,
+    "description": <description>,
     "text": <core_value_text>,
     "parent_id": <parent_id>
   }
