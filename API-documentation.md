@@ -7,7 +7,8 @@
 422: Unprocessable entity
 500: Internal server error
 
-```{
+```
+{
  error: {
    code: "invalid-token"
    message: "Token is either missing or invalid"
@@ -17,7 +18,8 @@
      "field_name": "Error message"
    }
  }
-}```
+}
+```
 
 ## Request Headers:
 
