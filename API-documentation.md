@@ -164,7 +164,6 @@ Status Code: 412 (Invalid request)
 ```
 "description": "" (required)
 "text": "" (required)
-
 ```
 ### Success Response:
 
@@ -228,11 +227,13 @@ Status code: 200 (ok)
 ```
 {
   data: [{
+    "id":<id>
     "description": <description>
     "text": <core_value_text>,
     "parent_id": <parent_id>
   }.
   {
+    "id":<id> 
     "description": <description>
     "text": <core_value_text>,
     "parent_id": <parent_id>
