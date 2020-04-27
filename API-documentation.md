@@ -344,7 +344,7 @@ Status code: 200 (ok)
     "hi5_quota_balance":<hi5_quota_balance>
   }.
   {
-   "id":<id>
+    "id":<id>
     "name": <name>
     "email": <email>,
     "display_name": <display_name>
