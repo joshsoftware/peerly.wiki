@@ -39,7 +39,7 @@ Note: `fields` section in error response will be present only when token is vali
 
 ## API Endpoints
 
-1. ### Google login
+### 1. Google login
 `POST /v1/oauth/google`
 
 ### Payload:
@@ -96,7 +96,7 @@ Status Code: 500 (InternalServerError)
 }
 ```
 -----------
-2. ### Logout
+### 2. Logout
 `POST /v1/logout`
 
 ### Success Response:
@@ -115,7 +115,7 @@ Status Code: 500 (InternalServerError)
 }
 ```
 -----------
-3. ### Core Values
+### 3. Core Values
 `POST /v1/organisations/:organization_id/core_values`
 
 ### Payload:
@@ -322,3 +322,58 @@ Status Code: 403 (forbidden)
   }
 }
 ```
+***
+
+### 4. Users
+
+`GET /v1/organisations/:organization_id/users`
+
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: [{
+    "id":<id>
+    "name": <name>
+    "email": <email>,
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+    "role_id": <role_id>
+    "hi5_quota_balance":<hi5_quota_balance>
+  }.
+  {
+   "id":<id>
+    "name": <name>
+    "email": <email>,
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+    "role_id": <role_id>
+    "hi5_quota_balance":<hi5_quota_balance>
+  }]
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+***
+
