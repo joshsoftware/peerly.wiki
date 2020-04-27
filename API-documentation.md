@@ -1,11 +1,12 @@
-## Error Response:
------------------
+
 ## API Error codes
-401: invalid token
-403: Access error
-412: Validation error
-422: Unprocessable entity
-500: Internal server error
+* 401: invalid token
+* 403: Access error
+* 412: Validation error
+* 422: Unprocessable entity
+* 500: Internal server error
+
+## Error Response:
 
 ```
 {
