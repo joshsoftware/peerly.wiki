@@ -25,7 +25,7 @@
  }
 }
 ```
-Note: Fields section in error response will be present only when token is valid and there are form validation errors
+Note: `fields` section in error response will be present only when token is valid and there are form validation errors
 
 ## Request Headers:
 
@@ -46,6 +46,8 @@ Note: Fields section in error response will be present only when token is valid 
 ```
 access_token: "" (required)
 ```
+Note: Validation must be present to check if signin email used for login belongs to valid organisation domain
+
 ### Success Response:
 
 Status code: 200 (ok)
@@ -94,7 +96,26 @@ Status Code: 500 (InternalServerError)
 }
 ```
 -----------
-2. ### Core Values
+2. ### Logout
+`POST /v1/logout`
+
+### Success Response:
+
+Status code: 200 (ok)
+
+### Error Response:
+
+Status Code: 500 (InternalServerError)
+
+```
+{ 
+  "error": {
+     message: "internal server error"
+  }
+}
+```
+-----------
+3. ### Core Values
 `POST /v1/organisations/:organization_id/core_values`
 
 ### Payload:
