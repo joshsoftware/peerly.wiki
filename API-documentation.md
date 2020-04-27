@@ -102,7 +102,7 @@ Status Code: 500 (InternalServerError)
 
 "description": "" (required)
 "text": "" (required)
-"parent_id": 1 (optional)
+"parent_id": null (optional)
 
 ```
 ### Success Response:
@@ -115,7 +115,7 @@ Status code: 201 (created)
     "id": <id>,
     "description": <description>,
     "text": <core_value_text>,
-    "parent_id": <parent_id>
+    "parent_id": <parent_id> (default null)
   }
 }
 ```
