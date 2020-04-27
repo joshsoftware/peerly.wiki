@@ -6,6 +6,10 @@
 * 422: Unprocessable entity
 * 500: Internal server error
 
+## API success codes
+* 201: Status created (POST Requests)
+* 200: Status ok
+
 ## Error Response:
 
 ```
@@ -21,6 +25,7 @@
  }
 }
 ```
+Note: Fields section in error response will be present only when token is valid and there are form validation errors
 
 ## Request Headers:
 
