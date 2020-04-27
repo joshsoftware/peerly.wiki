@@ -93,3 +93,209 @@ Status Code: 500 (InternalServerError)
   }
 }
 ```
+-----------
+2. ### Core Values
+`POST /v1/organisations/:organization_id/core_values`
+
+### Payload:
+```
+
+"description": "" (required)
+"text": "" (required)
+"parent_id": 1 (optional)
+
+```
+### Success Response:
+
+Status code: 201 (created)
+
+```
+{
+  data: {
+    "description": <description>
+    "text": <core_value_text>,
+    "parent_id": <parent_id>
+  }
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+
+Status Code: 412 (Invalid request)
+
+```
+{
+ error: {
+   code: "invalid-core-value"
+   message: "Invalid core value data"
+
+   fields: {
+     "field_name": "Error message",
+     "field_name": "Error message"
+   }
+ }
+}
+```
+
+***
+
+`PUT /v1/organisations/:organization_id/core_values/:core_value_id`
+
+### Payload:
+```
+"description": "" (required)
+"text": "" (required)
+
+```
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: {
+    "description": <description>
+    "text": <core_value_text>,
+    "parent_id": <parent_id>
+  }
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+
+Status Code: 412 (Invalid request)
+
+```
+{
+ error: {
+   code: "invalid-core-value"
+   message: "Invalid core value data"
+
+   fields: {
+     "field_name": "Error message",
+     "field_name": "Error message"
+   }
+ }
+}
+```
+
+***
+
+`GET /v1/organisations/:organization_id/core_values`
+
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: [{
+    "description": <description>
+    "text": <core_value_text>,
+    "parent_id": <parent_id>
+  }.
+  {
+    "description": <description>
+    "text": <core_value_text>,
+    "parent_id": <parent_id>
+  }]
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+***
+
+`GET /v1/organisations/:organization_id/core_values/:id`
+
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: {
+    "id":<id>
+    "description": <description>
+    "text": <core_value_text>,
+    "parent_id": <parent_id>
+  }
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
