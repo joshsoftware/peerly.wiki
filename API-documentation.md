@@ -1,6 +1,6 @@
 
 ## API Error codes
-* 401: invalid token
+* 401: Invalid token (Unauthorised)
 * 403: Access error
 * 412: Validation error
 * 422: Unprocessable entity
