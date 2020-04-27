@@ -1,19 +1,24 @@
-## Error Format: 
+## Error Response:
+-----------------
+## API Error codes
+401: invalid token
+403: Access error
+412: Validation error
+422: Unprocessable entity
+500: Internal server error
 
-```
-{
-  "field_name": [
-    "Some error message",
-    "Some other error message
-  ],
-  "field_name2": [
-    "Some other error message
-  ],
-  "field_name3": [
-    "Some error message",
-  ]
-}
-```
+```{
+ error: {
+   code: "invalid-token"
+   message: "Token is either missing or invalid"
+
+   fields: {
+     "field_name": "Error message",
+     "field_name": "Error message"
+   }
+ }
+}```
+
 ## Request Headers:
 
 ```
