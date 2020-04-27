@@ -1,3 +1,19 @@
+## Error Format: 
+
+```
+{
+  "field_name": [
+    "Some error message",
+    "Some other error message
+  ],
+  "field_name2": [
+    "Some other error message
+  ],
+  "field_name3": [
+    "Some error message",
+  ]
+}
+```
 ## Request Headers:
 
 ```
