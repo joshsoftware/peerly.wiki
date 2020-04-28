@@ -39,7 +39,7 @@ Note: `fields` section in error response will be present only when token is vali
 
 ## API Endpoints
 
-### 1. Google login
+## 1. Google login
 `POST /oauth/google`
 
 ### Payload:
@@ -96,7 +96,7 @@ Status Code: 500 (InternalServerError)
 }
 ```
 -----------
-### 2. Logout
+## 2. Logout
 `POST /logout`
 
 ### Success Response:
@@ -115,7 +115,7 @@ Status Code: 500 (InternalServerError)
 }
 ```
 -----------
-### 3. Core Values
+## 3. Core Values
 `POST /core_values`
 
 ### Payload:
@@ -324,13 +324,15 @@ Status Code: 403 (forbidden)
 ```
 ***
 
-### 4. Users
+## 4. Users
 
 `GET /users`
 
-## Query Params
+### Query Params
 - limit (optional)
-- offset(optional)
+- offset (optional)
+- starts_with (optional) search by text
+- org_id (optional)
 
 ### Success Response:
 
@@ -380,4 +382,62 @@ Status Code: 403 (forbidden)
 }
 ```
 ***
+## 5. Recognitions
+
+`GET /recognitions`
+
+### query params
+- recognition_by (optional)
+- recognition_for (optional)
+- core_value_id (optional)
+- limit (optional)
+- offset (optional)
+
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: [{
+    "id":<id>
+    "core_values_id": <core_value_id>
+    "recognition_text": <recognition_text>,
+    "recognition_for": <recognition_for>
+    "recognition_by": <recognition_by>
+    "recognition_on": <recognition_on>
+  }.
+  {
+    "id":<id>
+    "core_values_id": <core_value_id>
+    "recognition_text": <recognition_text>,
+    "recognition_for": <recognition_for>
+    "recognition_by": <recognition_by>
+    "recognition_on": <recognition_on>
+  }]
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+***
+
 
