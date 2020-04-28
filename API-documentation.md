@@ -179,7 +179,7 @@ Status Code: 400 (Invalid request)
 
 ***
 
-`PUT /core_values/:core_value_id`
+`PUT /core_values/:id`
 
 ### Payload:
 ```
