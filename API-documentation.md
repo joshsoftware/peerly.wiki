@@ -40,7 +40,7 @@ Note: `fields` section in error response will be present only when token is vali
 ## API Endpoints
 
 ### 1. Google login
-`POST /v1/oauth/google`
+`POST /oauth/google`
 
 ### Payload:
 ```
@@ -97,7 +97,7 @@ Status Code: 500 (InternalServerError)
 ```
 -----------
 ### 2. Logout
-`POST /v1/logout`
+`POST /logout`
 
 ### Success Response:
 
@@ -116,7 +116,7 @@ Status Code: 500 (InternalServerError)
 ```
 -----------
 ### 3. Core Values
-`POST /v1/organisations/:organization_id/core_values`
+`POST /organisations/:organization_id/core_values`
 
 ### Payload:
 ```
@@ -180,7 +180,7 @@ Status Code: 412 (Invalid request)
 
 ***
 
-`PUT /v1/organisations/:organization_id/core_values/:core_value_id`
+`PUT /organisations/:organization_id/core_values/:core_value_id`
 
 ### Payload:
 ```
@@ -240,7 +240,7 @@ Status Code: 412 (Invalid request)
 
 ***
 
-`GET /v1/organisations/:organization_id/core_values`
+`GET /organisations/:organization_id/core_values`
 
 ### Success Response:
 
@@ -285,7 +285,7 @@ Status Code: 403 (forbidden)
 ```
 ***
 
-`GET /v1/organisations/:organization_id/core_values/:id`
+`GET /organisations/:organization_id/core_values/:id`
 
 ### Success Response:
 
@@ -326,7 +326,7 @@ Status Code: 403 (forbidden)
 
 ### 4. Users
 
-`GET /v1/organisations/:organization_id/users`
+`GET /organisations/:organization_id/users`
 
 ### Success Response:
 
