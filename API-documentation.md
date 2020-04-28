@@ -120,7 +120,6 @@ Status Code: 500 (InternalServerError)
 
 ### Payload:
 ```
-
 "description": "" (required)
 "text": "" (required)
 "parent_id": null (optional)
@@ -348,6 +347,7 @@ Status code: 200 (ok)
     "profile_image_url": <profile_image_url>
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
+    "organisation_id": <organisation_id>
   }.
   {
     "id":<id>
@@ -357,6 +357,7 @@ Status code: 200 (ok)
     "profile_image_url": <profile_image_url>
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
+    "organisation_id": <organisation_id>
   }]
 }
 ```
@@ -440,4 +441,38 @@ Status Code: 403 (forbidden)
 ```
 ***
 
+`POST /recognitions`
+
+### Payload
+- recognition_for (required)
+- core_value_id (required)
+- recognition_text (required)
+			
+### Success Response:
+```
+Status code: 201 (created)
+```
+
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+***
 
