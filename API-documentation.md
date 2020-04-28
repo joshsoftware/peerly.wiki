@@ -2,7 +2,7 @@
 ## API Error codes
 * 401: Invalid token (Unauthorised)
 * 403: Access error
-* 412: Validation error
+* 400: Validation error
 * 422: Unprocessable entity
 * 500: Internal server error
 
@@ -116,7 +116,7 @@ Status Code: 500 (InternalServerError)
 ```
 -----------
 ### 3. Core Values
-`POST /organisations/:organization_id/core_values`
+`POST /core_values`
 
 ### Payload:
 ```
@@ -162,7 +162,7 @@ Status Code: 403 (forbidden)
 }
 ```
 
-Status Code: 412 (Invalid request)
+Status Code: 400 (Invalid request)
 
 ```
 {
@@ -180,7 +180,7 @@ Status Code: 412 (Invalid request)
 
 ***
 
-`PUT /organisations/:organization_id/core_values/:core_value_id`
+`PUT /core_values/:core_value_id`
 
 ### Payload:
 ```
@@ -222,7 +222,7 @@ Status Code: 403 (forbidden)
 }
 ```
 
-Status Code: 412 (Invalid request)
+Status Code: 400 (Invalid request)
 
 ```
 {
@@ -240,7 +240,7 @@ Status Code: 412 (Invalid request)
 
 ***
 
-`GET /organisations/:organization_id/core_values`
+`GET /core_values`
 
 ### Success Response:
 
@@ -285,7 +285,7 @@ Status Code: 403 (forbidden)
 ```
 ***
 
-`GET /organisations/:organization_id/core_values/:id`
+`GET /core_values/:id`
 
 ### Success Response:
 
@@ -326,7 +326,11 @@ Status Code: 403 (forbidden)
 
 ### 4. Users
 
-`GET /organisations/:organization_id/users`
+`GET /users`
+
+## Query Params
+- limit (optional)
+- offset(optional)
 
 ### Success Response:
 
