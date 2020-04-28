@@ -404,17 +404,17 @@ Status code: 200 (ok)
     "id":<id>
     "core_values_id": <core_value_id>
     "recognition_text": <recognition_text>,
-    "recognition_for": <recognition_for>
-    "recognition_by": <recognition_by>
-    "recognition_on": <recognition_on>
+    "recognition_for": <user_id>
+    "recognition_by": <user_id>
+    "recognition_on": <timestamp>
   }.
   {
     "id":<id>
     "core_values_id": <core_value_id>
     "recognition_text": <recognition_text>,
-    "recognition_for": <recognition_for>
-    "recognition_by": <recognition_by>
-    "recognition_on": <recognition_on>
+    "recognition_for": <user_id>
+    "recognition_by": <user_id>
+    "recognition_on": <timestamp>
   }]
 }
 ```
