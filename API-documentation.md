@@ -122,7 +122,7 @@ Status Code: 500 (InternalServerError)
 ```
 "description": "" (required)
 "text": "" (required)
-"parent_id": null (optional)
+"parent_core_value_id": null (optional)
 
 ```
 ### Success Response:
@@ -135,8 +135,9 @@ Status code: 201 (created)
     "id": <id>,
     "description": <description>,
     "text": <core_value_text>,
-    "parent_id": <parent_id> (default null)
-  }
+    "parent_core_value_id": <parent_id> (default null)
+    "org_id": <organisation_id>
+  } 
 }
 ```
 ### Error Response:
@@ -193,9 +194,11 @@ Status code: 200 (ok)
 ```
 {
   data: {
+    "id": <id>
     "description": <description>
     "text": <core_value_text>,
-    "parent_id": <parent_id>
+    "parent_core_value_id": <parent_id>
+    "org_id": <organisation_id>
   }
 }
 ```
@@ -251,13 +254,15 @@ Status code: 200 (ok)
     "id":<id>
     "description": <description>
     "text": <core_value_text>,
-    "parent_id": <parent_id>
+    "parent_core_value_id": <parent_id>
+    "org_id": <organisation_id>
   }.
   {
     "id":<id> 
     "description": <description>
     "text": <core_value_text>,
-    "parent_id": <parent_id>
+    "parent_core_value_id": <parent_id>
+    "org_id": <organisation_id>
   }]
 }
 ```
@@ -296,7 +301,8 @@ Status code: 200 (ok)
     "id":<id>
     "description": <description>
     "text": <core_value_text>,
-    "parent_id": <parent_id>
+    "parent_core_value_id": <parent_id>
+    "org_id": <organisation_id>
   }
 }
 ```
@@ -341,23 +347,25 @@ Status code: 200 (ok)
 {
   data: [{
     "id":<id>
-    "name": <name>
+    "first_name": <first_name>
+    "last_name": <last_name>
     "email": <email>,
     "display_name": <display_name>
     "profile_image_url": <profile_image_url>
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
-    "organisation_id": <organisation_id>
+    "org_id": <organisation_id>
   }.
   {
     "id":<id>
-    "name": <name>
+    "first_name": <first_name>
+    "last_name": <last_name>
     "email": <email>,
     "display_name": <display_name>
     "profile_image_url": <profile_image_url>
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
-    "organisation_id": <organisation_id>
+    "org_id": <organisation_id>
   }]
 }
 ```
@@ -388,8 +396,8 @@ Status Code: 403 (forbidden)
 `GET /recognitions`
 
 ### query params
-- recognition_by (optional)
-- recognition_for (optional)
+- given_by (optional)
+- given_for (optional)
 - core_value_id (optional)
 - limit (optional)
 - offset (optional)
@@ -403,18 +411,19 @@ Status code: 200 (ok)
   data: [{
     "id":<id>
     "core_values_id": <core_value_id>
-    "recognition_text": <recognition_text>,
-    "recognition_for": <user_id>
-    "recognition_by": <user_id>
-    "recognition_on": <timestamp>
+    "text": <recognition_text>,
+    "given_for": <user_id>
+    "given_by": <user_id>
+    "given_at": <timestamp>
   }.
   {
     "id":<id>
     "core_values_id": <core_value_id>
-    "recognition_text": <recognition_text>,
-    "recognition_for": <user_id>
-    "recognition_by": <user_id>
-    "recognition_on": <timestamp>
+    "text": <recognition_text>,
+    "given_for": <user_id>
+    "given_by": <user_id>
+    "given_at": <timestamp>
+ 
   }]
 }
 ```
@@ -444,13 +453,24 @@ Status Code: 403 (forbidden)
 `POST /recognitions`
 
 ### Payload
-- recognition_for (required)
+- given_for (required)
 - core_value_id (required)
-- recognition_text (required)
+- text (required)
 			
 ### Success Response:
-```
 Status code: 201 (created)
+
+```
+{
+  data: {
+    "id":<id>
+    "core_values_id": <core_value_id>
+    "text": <recognition_text>,
+    "given_for": <user_id>
+    "given_by": <user_id>
+    "given_at": <timestamp>
+  } 
+}
 ```
 
 ### Error Response:
