@@ -392,16 +392,17 @@ Status Code: 403 (forbidden)
 ```
 ***
 ## 5. Recognitions
+ List Recognitions
+`POST /recognitions`
 
-`GET /recognitions`
-
-### query params
+### Payload
 - given_by (optional)
 - given_for (optional)
 - core_value_id (optional)
 - limit (optional)
 - offset (optional)
 
+Note: Making the GET recognitions API a POST request to avoid max url length(because of the query params) so that server should not reject the api call
 ### Success Response:
 
 Status code: 200 (ok)
