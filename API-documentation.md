@@ -392,10 +392,9 @@ Status Code: 403 (forbidden)
 ```
 ***
 ## 5. Recognitions
- List Recognitions
-`POST /recognitions`
+`GET /recognitions`
 
-### Payload
+### Query params
 - given_by (optional)
 - given_for (optional)
 - core_value_id (optional)
