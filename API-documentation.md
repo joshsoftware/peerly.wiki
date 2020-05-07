@@ -355,6 +355,8 @@ Status code: 200 (ok)
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
     "org_id": <organisation_id>
+    "soft_delete_by": <user_id>
+    "soft_delete_at": <timestamp>
   }.
   {
     "id":<id>
@@ -366,6 +368,8 @@ Status code: 200 (ok)
     "role_id": <role_id>
     "hi5_quota_balance":<hi5_quota_balance>
     "org_id": <organisation_id>
+    "soft_delete_by": <user_id>
+    "soft_delete_at": <timestamp>
   }]
 }
 ```
