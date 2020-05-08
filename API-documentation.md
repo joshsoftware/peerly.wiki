@@ -337,7 +337,7 @@ Status Code: 403 (forbidden)
 - limit (optional)
 - offset (optional)
 - starts_with (optional) search by text
-- org_id (optional)
+- org_id (optional only for super admin access) 
 
 ### Success Response:
 
@@ -394,6 +394,78 @@ Status Code: 403 (forbidden)
   }
 }
 ```
+
+`GET /user/:id`
+
+### Success Response:
+Status code: 200 (ok)
+
+```
+{
+  data: {
+    "id":<id>
+    "first_name": <first_name>
+    "last_name": <last_name>
+    "email": <email>,
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+    "role_id": <role_id>
+    "hi5_quota_balance":<hi5_quota_balance>
+    "org_id": <organisation_id>
+  }
+}
+```
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     message: "Permission required"
+  }
+}
+```
+
+`PUT /user/:id`
+
+### Payload
+```
+"first_name": <first_name> (required)
+"last_name": <last_name> (required)
+"display_name": <display_name> (required)
+"profile_image_url": <profile_image_url> (optional)
+```
+### Success Response:
+Status code: 200 (ok)
+
+```
+{
+  data: {
+    "id":<id>
+    "first_name": <first_name>
+    "last_name": <last_name>
+    "email": <email>,
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+    "role_id": <role_id>
+    "hi5_quota_balance":<hi5_quota_balance>
+    "org_id": <organisation_id>
+  }
+}
+```
+Note: No POST API for users they will be created by login
+
 ***
 ## 5. Recognitions
 `GET /recognitions`
