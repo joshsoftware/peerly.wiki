@@ -394,7 +394,7 @@ Status Code: 403 (forbidden)
   }
 }
 ```
-
+***
 `GET /user/:id`
 
 ### Success Response:
@@ -436,6 +436,7 @@ Status Code: 403 (forbidden)
   }
 }
 ```
+***
 
 `PUT /user/:id`
 
