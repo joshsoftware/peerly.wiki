@@ -15,8 +15,8 @@
 ```
 {
  error: {
-   code: "invalid-token"
-   message: "Token is either missing or invalid"
+   code: "invalid_data"
+   message: "Please provide valid form data"
 
    fields: {
      "field_name": "Error message",
@@ -81,6 +81,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -147,6 +148,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -157,17 +159,17 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
 ```
-
 Status Code: 400 (Invalid request)
 
 ```
 {
  error: {
-   code: "invalid-core-value"
+   code: "invalid_data"
    message: "Invalid core value data"
 
    fields: {
@@ -209,6 +211,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -219,6 +222,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -229,7 +233,7 @@ Status Code: 400 (Invalid request)
 ```
 {
  error: {
-   code: "invalid-core-value"
+   code: "invalid_data"
    message: "Invalid core value data"
 
    fields: {
@@ -273,6 +277,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -283,6 +288,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -313,6 +319,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -323,6 +330,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -380,6 +388,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -390,6 +399,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -422,6 +432,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -432,6 +443,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -478,7 +490,6 @@ Note: No POST API for users they will be created by login
 - limit (optional)
 - offset (optional)
 
-Note: Making the GET recognitions API a POST request to avoid max url length(because of the query params) so that server should not reject the api call
 ### Success Response:
 
 Status code: 200 (ok)
@@ -511,6 +522,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -521,6 +533,7 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
   }
 }
@@ -557,6 +570,7 @@ Status Code: 401 (Unauthorized)
 ```
 { 
   "error": {
+    code: "invalid_token"
     message: "unauthorized user"
   }
 }
@@ -567,7 +581,53 @@ Status Code: 403 (forbidden)
 ```
 { 
   "error": {
+     code: "access_denied"
      message: "Permission required"
+  }
+}
+```
+***
+
+## 6. Recognition Hi5
+
+`POST /recognitions/:recognition_id/hi5`
+
+### Payload
+- comment (optional)
+			
+### Success Response:
+Status code: 201 (created)
+
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    code: "invalid_token"
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     code: "access_denied"
+     message: "Permission required"
+  }
+}
+```
+Status Code: 400
+
+```
+{ 
+  "error": {
+     code: "insufficient_hi5_balance"
+     message: "Hi5 quota balance is insufficient for this action"
   }
 }
 ```
