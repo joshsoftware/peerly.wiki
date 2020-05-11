@@ -405,7 +405,11 @@ Status Code: 403 (forbidden)
 }
 ```
 ***
-`GET /users/:id`
+`GET /users/:id/profile` (For admin only)
+
+Note: For fetching profile information of a logged in user API endpoint should be
+
+`GET /users/me/profile`
 
 ### Success Response:
 Status code: 200 (ok)
