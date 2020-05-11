@@ -405,7 +405,7 @@ Status Code: 403 (forbidden)
 }
 ```
 ***
-`GET /user/:id`
+`GET /users/:id`
 
 ### Success Response:
 Status code: 200 (ok)
@@ -450,7 +450,7 @@ Status Code: 403 (forbidden)
 ```
 ***
 
-`PUT /user/:id`
+`PUT /users/:id`
 
 ### Payload
 ```
