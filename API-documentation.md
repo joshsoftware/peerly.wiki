@@ -454,7 +454,7 @@ Status Code: 403 (forbidden)
 ```
 ***
 
-`PUT /users/:id`
+`PUT /users/me`
 
 ### Payload
 ```
@@ -481,6 +481,24 @@ Status code: 200 (ok)
   }
 }
 ```
+***
+
+`PUT /users/:id` (for admin only)
+
+### Payload
+```
+"role_id": <role_id> (required)
+```
+### Success Response:
+Status code: 200 (ok)
+
+***
+`DELETE /users/:id` (for admin only)
+ Soft deletes the user
+
+### Success Response:
+Status code: 200 (ok)
+
 Note: No POST API for users they will be created by login
 
 ***
