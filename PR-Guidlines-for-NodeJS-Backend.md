@@ -16,5 +16,5 @@
 14. Comments can be marked resolved only by project owner.
 15. Once you are done with resolving comments, remove `wip` label and re-request for review.
 
-### Note: Any PR not adhering to these gudlines will be rejected.
+> Note: Any PR not adhere to these guidlines will be rejected.
    
