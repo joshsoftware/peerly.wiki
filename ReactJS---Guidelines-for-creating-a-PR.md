@@ -7,7 +7,7 @@
   (e.g. `feature/react/1/bootstrap-react-project`)
   - **type** (feature/bug/enhancement/hotfix)
   - **tech**: `react` in our case
-  - user's **initials** in lowercase (e.g. `sb` for Sahil Bhatia)
+  - **issue number**
   - **issue title** in kebab-case  
     (i.e. lowercase, hyphen-separated)
 
@@ -25,6 +25,7 @@
   (e.g. when PR is raised, it's the reviewer. If PR is rejected, it's the developer)
 - **Projects:** Select `ReactJS Frontend
 - **Linked issues:** Select the corresponding issue
+- Assign the label `react-frontend`
 
 - Ensure there are no typos/spelling mistakes
 - Do NOT make 1 huge commit. Instead, make multiple small, self-sufficient commits
@@ -33,5 +34,5 @@
 - Raise a PR (in `draft mode`) right after first commit
 - When PR is ready for review, bring it out from the `draft mode`
 - When configurations like `.gitignore` or `.env.sample` are changed, create a separate commit for it
-- Comments shold ONLY be resolved by "project maintainer" (i.e. Mayuri or Sahil for this project)
-- After implementing the feedback from comments, re-raise the PR and follow the same steps
+- Comments should ONLY be resolved by "project maintainer" (i.e. Mayuri or Sahil for this project)
+- After implementing the feedback from comments, update the PR and follow the same steps
