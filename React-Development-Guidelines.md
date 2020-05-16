@@ -152,6 +152,7 @@
 
 - [JS Basics](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [What's new in ES6](http://ryandao.net/summary-ecmascript-6-major-features/)
+- [Functional Programming Basics](https://www.tutorialspoint.com/functional_programming/functional_programming_introduction.htm)
 
 ### React Specific
 
