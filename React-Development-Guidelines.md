@@ -3,7 +3,8 @@
 ## Initial Configuration
 
 - Use [create-react-app](https://github.com/facebook/create-react-app) starter kit to get started. DON'T eject it
-- Configure [eslint-react](https://www.npmjs.com/package/eslint-plugin-react) for your project and editor. Keep the configuration in `.eslintrc` file
+- Configure [eslint-react](https://www.npmjs.com/package/eslint-plugin-react) for your project and editor.
+- Keep the configuration in [`.eslintrc` file](https://gist.github.com/sahilbhatia/ee22ed979208a4ec055b967d1af02ba8)
 - Configure [prettier-eslint](https://github.com/prettier/prettier-eslint)
 - Use [husky](https://github.com/typicode/husky) for configuring pre-commit hooks
 - Install [prop-types](https://www.npmjs.com/package/prop-types)
