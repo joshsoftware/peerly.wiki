@@ -59,7 +59,7 @@
 - Don't use both `yarn.lock` and `package-json.lock` in the same project
 - Add all environment variables to `.env.local` file with REACT*APP* prefix
 - Add comments (wherever required) to explain logic
-- Never assign a value directly to export
+- Use absolute paths while importing (e.g. `import Image from "core-components/Image/Image.jsx";`)
 
 ### Naming Conventions
 
