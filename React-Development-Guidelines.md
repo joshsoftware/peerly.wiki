@@ -42,6 +42,7 @@
 ### Testing
 
 - [Jest](https://jestjs.io/), [ReactTestingLibrary](https://github.com/testing-library/react-testing-library) - for functional testing
+- [Jest Styled Components](https://github.com/styled-components/jest-styled-components)
 - [Cypress](https://www.cypress.io/) - for E2E tests
 
 ## Development Guidelines
