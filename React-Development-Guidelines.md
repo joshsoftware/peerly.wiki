@@ -87,6 +87,8 @@
   - No hard-coded height/width/margin/padding
 - Follow composition pattern (not inheritance)
 - Create pure, stateless, functional (presentation/dumb) components
+- Always wrap exported component in `React.memo`  
+  (e.g. `export default React.memo(Button)`)
 - Every component should have:
   - [key](https://reactjs.org/docs/lists-and-keys.html#keys) prop
   - [PropTypes](https://reactjs.org/docs/typechecking-with-proptypes.html)
