@@ -655,3 +655,78 @@ Status Code: 400
 ```
 ***
 
+## 7. Recognition reporting and moderation
+
+`POST recognitions/:recognition_id/report`
+
+### Payload
+```
+mark_as: <string> (required) and one of ["fraud","not_relevant", "incorrect"]
+reason: <text> (required)
+```
+
+### Success Response:
+Status code: 201 (created)
+
+
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    code: "invalid_token"
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     code: "access_denied"
+     message: "Permission required"
+  }
+}
+```
+***
+
+`POST recognitions/:recognition_id/review`
+
+### Payload
+```
+is_inappropriate: <bool> (required)
+comment: <text> (optional)
+```
+
+### Success Response:
+Status code: 201 (created)
+
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    code: "invalid_token"
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     code: "access_denied"
+     message: "Permission required"
+  }
+}
+```
+***
+
