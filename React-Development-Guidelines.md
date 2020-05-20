@@ -123,7 +123,7 @@
     - appConstants.js
     - routeConstants.js
     - actionConstants.js // simple constant declarations for action names
-  - HOC (higher order components)
+  - higher-order-components (higher order components)
   - actions/
     (functions that returns `action` object (passed to `dispatch`))
   - sagas/
@@ -142,7 +142,7 @@
     - Shared functions (MUST BE pure functions)
   - core-components/
     - image/
-       - imageComponent
+       - ImageComponent.js
        - test file
   - shared-components/
     - layout
