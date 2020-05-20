@@ -110,46 +110,49 @@
 - package.json
 - yarn.lock
 - public/
+    - assets/
+      - images/
+      - fonts/
+      - svgs
   - favicon.ico
   - manifest.json
   - robots.txt
   - index.html
 - src/
-  - assets/
-    - images/
-    - fonts/
-    - svgs
-  - containers/
-    - A folder per route. This contains components to be rendered matching given route. Usually `containers`.
-  - components/
-    - core/
-      - these components should be pure functions and should not have any project specific logic
-    - shared/
-      // project specific re-usable components. Example:
-      - User/
-        - User.js
-        - User.style.js
-        - User.test.js
-    - layout/
-  - actionConstants/
-    // simple constatnt declarations for action names
+  - constants/
+    - appConstants.js
+    - routeConstants.js
+    - actionConstants.js // simple constant declarations for action names
+  - HOC (higher order components)
   - actions/
-    // functions that returns `action` object (passed to `dispatch`)
+    (functions that returns `action` object (passed to `dispatch`))
   - sagas/
-    // middleware for Redux - handles side-effects
+    (middleware for Redux - handles side-effects)
   - apis/
-    // services for making API calls
+    (services for making API calls)
   - reducers/
-    // entities that manipulate the store
+    (entities that manipulate the store)
   - selectors/
-    // re-select files - used for memoization
+    (re-select files - used for memoization)
   - hooks/
     - Custom hooks (if any)
   - helpers/
     - Shared functions (which may not be pure functions)
   - utils/
     - Shared functions (MUST BE pure functions)
-
+  - core-components/
+    - image/
+       - imageComponent
+       - test file
+  - shared-components/
+    - layout
+    - high-five-components
+    - routes
+  - utils/ // Common utility files like API helpers action generators
+  - featurewise-directories/
+    - containerComponents // container files
+    - non shared presentational components
+    - container test files
 ## Learning Resources
 
 ### Plain JavaScript
