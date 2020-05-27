@@ -63,6 +63,8 @@
 - Add comments (wherever required) to explain logic
 - Use absolute paths while importing (e.g. `import Image from "core-components/Image/Image.jsx";`)
 
+- If there is not custom feature to be added in third party component, export it directly from the core component
+- Do not add test cases for directly exported components from the third-party library (as we don't want to test their code), Add test case if you have added some custom changes in core components, test that functionality only
 ### Naming Conventions
 
 - Use kebab-case (hyphen separated lowercase words) for naming folders
