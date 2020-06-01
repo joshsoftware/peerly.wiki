@@ -2,7 +2,8 @@
 ## API Error codes
 * 401: Invalid token (Unauthorised)
 * 403: Access error
-* 400: Validation error
+* 400: Validation error or URL is incorrect for APIs (POST, PUT)
+* 404: Incorrect URLs (id incorrect) for GET API
 * 422: Unprocessable entity
 * 500: Internal server error
 
