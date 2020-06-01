@@ -65,11 +65,12 @@
 
 - If there is not custom feature to be added in third party component, export it directly from the core component
 - Do not add test cases for directly exported components from the third-party library (as we don't want to test their code), Add test case if you have added some custom changes in core components, test that functionality only
+- Check if the component you require is present in [React Bootstrap](https://github.com/react-bootstrap/react-bootstrap) before making a custom one.
+
 ### Naming Conventions
 
 - Use kebab-case (hyphen separated lowercase words) for naming folders
 - Match your component-related files with the component name (use PascalCase - first letter of each word capitalized, no spacing between words)
-- Check if the component you require is present in [React Bootstrap](https://github.com/react-bootstrap/react-bootstrap) before making a custom one.
 
 ### React Specific
 
