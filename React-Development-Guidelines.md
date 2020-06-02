@@ -71,6 +71,7 @@
 
 - Use kebab-case (hyphen separated lowercase words) for naming folders
 - Match your component-related files with the component name (use PascalCase - first letter of each word capitalized, no spacing between words)
+- Use camelCase for component props and variables
 
 ### React Specific
 
