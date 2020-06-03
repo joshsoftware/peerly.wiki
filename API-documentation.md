@@ -529,7 +529,7 @@ Status code: 200 (ok)
          "id": <core_value_id>,
          "text": <core_value_text>,
          "description": <desc>
-         "thumbnail_url": <icon_img_url>
+         "thumbnail": <icon_img_url>
     }
   }.
   {
@@ -542,7 +542,7 @@ Status code: 200 (ok)
          "id": <core_value_id>,
          "text": <core_value_text>,
          "description": <desc>
-         "thumbnail_url": <icon_img_url>
+         "thumbnail": <icon_img_url>
     }
   }]
 }
