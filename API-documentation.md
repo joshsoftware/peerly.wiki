@@ -521,20 +521,29 @@ Status code: 200 (ok)
 {
   data: [{
     "id":<id>
-    "core_values_id": <core_value_id>
     "text": <recognition_text>,
-    "given_for": <user_id>
-    "given_by": <user_id>
-    "given_at": <timestamp>
+    "given_for": <user_id>,
+    "given_by": <user_id>,
+    "given_at": <timestamp>,
+    "core_value":{
+         "id": <core_value_id>,
+         "text": <core_value_text>,
+         "description": <desc>
+         "thumbnail_url": <icon_img_url>
+    }
   }.
   {
-    "id":<id>
-    "core_values_id": <core_value_id>
+    "id":<id>,
     "text": <recognition_text>,
-    "given_for": <user_id>
-    "given_by": <user_id>
-    "given_at": <timestamp>
- 
+    "given_for": <user_id>,
+    "given_by": <user_id>,
+    "given_at": <timestamp>,
+    "core_value":{
+         "id": <core_value_id>,
+         "text": <core_value_text>,
+         "description": <desc>
+         "thumbnail_url": <icon_img_url>
+    }
   }]
 }
 ```
@@ -662,7 +671,7 @@ Status Code: 400
 
 ### Payload
 ```
-mark_as: <string> (required) and one of ["fraud","not_relevant", "incorrect"]
+mark_as: <string> (required) and one of ["fraud", "not_relevant", "incorrect"]
 reason: <text> (required)
 ```
 
