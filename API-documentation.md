@@ -256,18 +256,20 @@ Status code: 200 (ok)
 ```
 {
   data: [{
-    "id":<id>
-    "description": <description>
+    "id":<id>,
+    "description": <description>,
     "text": <core_value_text>,
-    "parent_core_value_id": <parent_id>
-    "org_id": <organisation_id>
+    "parent_core_value_id": <parent_id>,
+    "org_id": <organisation_id>,
+    "thumbnail": <thumbnail_url_string>
   }.
   {
-    "id":<id> 
-    "description": <description>
+    "id":<id>,
+    "description": <description>,
     "text": <core_value_text>,
-    "parent_core_value_id": <parent_id>
-    "org_id": <organisation_id>
+    "parent_core_value_id": <parent_id>,
+    "org_id": <organisation_id>,
+    "thumbnail": <thumbnail_url_string>
   }]
 }
 ```
@@ -310,6 +312,7 @@ Status code: 200 (ok)
     "text": <core_value_text>,
     "parent_core_value_id": <parent_id>
     "org_id": <organisation_id>
+    "thumbnail": <thumbnail_url_string>
   }
 }
 ```
@@ -522,8 +525,18 @@ Status code: 200 (ok)
   data: [{
     "id":<id>
     "text": <recognition_text>,
-    "given_for": <user_id>,
-    "given_by": <user_id>,
+    "given_for": {
+          id: <user_id>,
+          first_name: <string>,
+          last_name: <string>
+          profile_image_url:<url_string>
+     },
+    "given_by": : {
+          id: <user_id>,
+          first_name: <string>,
+          last_name: <string>
+          profile_image_url:<url_string>
+    },
     "given_at": <timestamp>,
     "core_value":{
          "id": <core_value_id>,
@@ -535,8 +548,18 @@ Status code: 200 (ok)
   {
     "id":<id>,
     "text": <recognition_text>,
-    "given_for": <user_id>,
-    "given_by": <user_id>,
+    "given_for": {
+          id: <user_id>,
+          first_name: <string>,
+          last_name: <string>
+          profile_image_url:<url_string>
+     },
+    "given_by": : {
+          id: <user_id>,
+          first_name: <string>,
+          last_name: <string>
+          profile_image_url:<url_string>
+    },
     "given_at": <timestamp>,
     "core_value":{
          "id": <core_value_id>,
