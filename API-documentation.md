@@ -82,13 +82,13 @@ Status Code: 401 (Unauthorized)
 ```
 Unauthorized
 ```
-(valid access_token but unauthorized user)
+(valid access_token but invalid organization)
 Status Code: 401 (Unauthorized)
 
 ```
 { 
   "error": {
-    code: "invalid_token"
+    code: "invalid_organization"
     message: "unauthorized user"
   }
 }
