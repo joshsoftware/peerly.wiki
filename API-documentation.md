@@ -76,7 +76,13 @@ iat: epoch (seconds) - time of issuing the token
 ```
 
 ### Error Response:
+(invalid access_token)
+Status Code: 401 (Unauthorized)
 
+```
+Unauthorized
+```
+(valid access_token but unauthorized user)
 Status Code: 401 (Unauthorized)
 
 ```
