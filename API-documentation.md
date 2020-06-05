@@ -125,7 +125,7 @@ Status Code: 500 (InternalServerError)
 "description": "" (required)
 "text": "" (required)
 "parent_core_value_id": null (optional)
-
+"thumbnail_url" : <s3_bucket_url_after_image_upload>
 ```
 ### Success Response:
 
@@ -189,6 +189,7 @@ Status Code: 400 (Invalid request)
 ```
 "description": "" (required)
 "text": "" (required)
+"thumbnail_url" : <s3_bucket_url_after_image_upload>
 ```
 ### Success Response:
 
@@ -261,7 +262,7 @@ Status code: 200 (ok)
     "text": <core_value_text>,
     "parent_core_value_id": <parent_id>,
     "org_id": <organisation_id>,
-    "thumbnail": <thumbnail_url_string>
+    "thumbnail_url": <thumbnail_url_string>
   }.
   {
     "id":<id>,
@@ -269,7 +270,7 @@ Status code: 200 (ok)
     "text": <core_value_text>,
     "parent_core_value_id": <parent_id>,
     "org_id": <organisation_id>,
-    "thumbnail": <thumbnail_url_string>
+    "thumbnail_url": <thumbnail_url_string>
   }]
 }
 ```
@@ -763,3 +764,21 @@ Status Code: 403 (forbidden)
 ```
 ***
 
+## 7. Image Upload
+
+`GET /s3_signed_url`
+
+### Query params
+- type (required) (either profile or core_value)
+
+### Success Response:
+
+Status code: 200 (ok)
+
+```
+{
+  data: {
+     s3_signed_url: <string>
+  }
+}
+```
