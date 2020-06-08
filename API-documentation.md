@@ -532,20 +532,20 @@ Status code: 200 (ok)
   data: [{
     "id":<id>
     "text": <recognition_text>,
-    "given_for": {
+    "givenFor": {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
      },
-    "given_by": : {
+    "givenBy": : {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
     },
     "given_at": <timestamp>,
-    "core_value":{
+    "coreValue":{
          "id": <core_value_id>,
          "text": <core_value_text>,
          "description": <desc>
@@ -555,20 +555,20 @@ Status code: 200 (ok)
   {
     "id":<id>,
     "text": <recognition_text>,
-    "given_for": {
+    "givenFor": {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
      },
-    "given_by": : {
+    "givenBy": : {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
     },
     "given_at": <timestamp>,
-    "core_value":{
+    "coreValue":{
          "id": <core_value_id>,
          "text": <core_value_text>,
          "description": <desc>
