@@ -51,6 +51,7 @@ Note: Validation must be present to check if signin email used for login belongs
 
 ### Success Response:
 Status code: 201 (created)
+```
 Status code: 200 (ok)
 
 ```
