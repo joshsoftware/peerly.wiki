@@ -509,8 +509,8 @@ Note: No POST API for users they will be created by login
 `GET /recognitions`
 
 ### Query params
-- given_by (optional)
-- given_for (optional)
+- given_by_user (optional)
+- given_for_user (optional)
 - core_value_id (optional)
 - limit (optional)
 - offset (optional)
@@ -524,13 +524,13 @@ Status code: 200 (ok)
   data: [{
     "id":<id>
     "text": <recognition_text>,
-    "givenFor": {
+    "given_for_user": {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
      },
-    "givenBy": : {
+    "given_by_user" : {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
@@ -547,13 +547,13 @@ Status code: 200 (ok)
   {
     "id":<id>,
     "text": <recognition_text>,
-    "givenFor": {
+    "given_for_user": {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
           profile_image_url:<url_string>
      },
-    "givenBy": : {
+    "given_by_user" : {
           id: <user_id>,
           first_name: <string>,
           last_name: <string>
@@ -597,7 +597,7 @@ Status Code: 403 (forbidden)
 `POST /recognitions`
 
 ### Payload
-- given_for (required)
+- given_for_user (required)
 - core_value_id (required)
 - text (required)
 			
@@ -610,8 +610,8 @@ Status code: 201 (created)
     "id":<id>
     "core_values_id": <core_value_id>
     "text": <recognition_text>,
-    "given_for": <user_id>
-    "given_by": <user_id>
+    "given_for_user": <user_id>
+    "given_by_user": <user_id>
     "given_at": <timestamp>
   } 
 }
