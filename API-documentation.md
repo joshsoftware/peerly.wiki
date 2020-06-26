@@ -510,9 +510,12 @@ Note: No POST API for users they will be created by login
 `GET /recognitions`
 
 ### Query params
-- given_by_user (optional)
-- given_for_user (optional)
-- core_value_id (optional)
+- top_hi5_recognitions <number> (default 5)
+- from_date: <date> (default null) format epoch
+- to_date: <date> (default null) format epoch/ date obj UTC
+- given_to array_of[<user_id>]
+- given_by array_of[<user_id>]
+- core_value_ids array_of[<core_value_ids>]
 - limit (optional)
 - offset (optional)
 
