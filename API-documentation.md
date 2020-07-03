@@ -691,6 +691,51 @@ Status Code: 400
   }
 }
 ```
+***
+`GET /recognitions/:recognition_id/hi5`
+
+### Query params
+- limit (optional)
+- offset (optional)
+
+### Success Response:
+Status code: 201 (created)
+```
+{
+  data: [{
+    "user_id":<id>
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+  },{
+    "user_id":<id>
+    "display_name": <display_name>
+    "profile_image_url": <profile_image_url>
+  }]
+```
+
+### Error Response:
+
+Status Code: 401 (Unauthorized)
+
+```
+{ 
+  "error": {
+    code: "invalid_token"
+    message: "unauthorized user"
+  }
+}
+```
+
+Status Code: 403 (forbidden)
+
+```
+{ 
+  "error": {
+     code: "access_denied"
+     message: "Permission required"
+  }
+}
+```
 
 ***
 
