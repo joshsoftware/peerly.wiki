@@ -546,7 +546,8 @@ Status code: 200 (ok)
          "text": <core_value_text>,
          "description": <desc>
          "thumbnail": <icon_img_url>
-    }
+    },
+    "hi5_count": <number>
   }.
   {
     "id":<id>,
@@ -569,8 +570,9 @@ Status code: 200 (ok)
          "text": <core_value_text>,
          "description": <desc>
          "thumbnail": <icon_img_url>
-    }
-  }]
+    },
+    "hi5_count": <number>
+ }]
 }
 ```
 ### Error Response:
@@ -689,6 +691,7 @@ Status Code: 400
   }
 }
 ```
+
 ***
 
 ## 7. Recognition reporting and moderation
